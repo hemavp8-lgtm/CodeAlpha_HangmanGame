@@ -35,7 +35,7 @@ python hangman.py
 - Guess the complete word to win!
 
 ## Author
-Vishal
+Hemalatha V
 
 ## Project Type
 Beginner Python Console Application
